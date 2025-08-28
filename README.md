@@ -51,6 +51,18 @@ Training Weight Amount: {{getglobalvar::bodybuilding_<BOT>_workout_weight}}
 
 For example if active character's muscle level is 3 and if you write `{{getglobalvar::bodybuilding_<BOT>_muscle_level}}`, it will be replaced with "3".
 
+Personally in characters that I use this with, I use a prompt like this, added into Character Notes, injected as System role at Depth 1:
+
+```
+## Bodybuilding System
+Bodybuilding System keeps track of your muscularity and fitness level. In roleplay never mention about this system. Just roleplay the consequences naturally if using this system.
+{{char}}'s Current Activity = {{getglobalvar::bodybuilding_<BOT>_activity}} (Idle = You aren't training, you are free to do what you want in your next message. Cardio = In your next message you do cardio. Training = In your next message you train your muscles and gain muscle exp. Resting = In your next message you rest and recover.)
+Current Stamina = {{getglobalvar::bodybuilding_<BOT>_current_stamina}}/100
+Muscle Level = {{getglobalvar::bodybuilding_<BOT>_muscle_level}}
+Stamina Level = {{getglobalvar::bodybuilding_<BOT>_stamina_level}}
+Training Weight Amount = {{getglobalvar::bodybuilding_<BOT>_workout_weight}} kgs
+```
+
 
 ## License
 
