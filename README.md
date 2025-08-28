@@ -34,6 +34,24 @@ Use `/body` slash command to open the Muscle System control window.
 
 **Injuries:** If you suffer an injury during training, you will be told to rest for X turns.
 
+## Variables
+Here are the list of global variables this system creates. You can use those variables to create your own prompts to show AI system values in real time.
+
+```
+Current Activity: {{getglobalvar::bodybuilding_<BOT>_activity}}
+Current Stamina: {{getglobalvar::bodybuilding_<BOT>_current_stamina}}
+Injured Status: {{getglobalvar::bodybuilding_<BOT>_injured}}
+Injury Duration: {{getglobalvar::bodybuilding_<BOT>_injury_duration}}
+Muscle EXP: {{getglobalvar::bodybuilding_<BOT>_muscle_exp}}
+Muscle Level: {{getglobalvar::bodybuilding_<BOT>_muscle_level}}
+Stamina EXP: {{getglobalvar::bodybuilding_<BOT>_stamina_exp}}
+Stamina Level: {{getglobalvar::bodybuilding_<BOT>_stamina_level}}
+Training Weight Amount: {{getglobalvar::bodybuilding_<BOT>_workout_weight}}
+```
+
+For example if active character's muscle level is 3 and if you write `{{getglobalvar::bodybuilding_<BOT>_muscle_level}}`, it will be replaced with "3".
+
+
 ## License
 
 Creative Commons Zero
